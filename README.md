@@ -48,7 +48,7 @@ Tools and commands used include:
 
 ### Complete Smart Study Room Model
 
-![Final Model](FINALMODEL.jpeg)
+![Final Model]([FINALMODEL.jpeg](https://github.com/sargunkaur9575/smart-study-home/blob/main/FINAL%20MODEL.jpeg))
 
 ### Hardware Setup
 
