@@ -48,7 +48,7 @@ Tools and commands used include:
 
 ### Complete Smart Study Room Model
 
-![Final Model](FINAL MODEL.jpeg)
+![Final Model](FINALMODEL.jpeg)
 ### Hardware Setup
 
 ![Hardware Setup](HARDWARESETUP.jpeg)
